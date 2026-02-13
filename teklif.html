@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Teklif Al | Rüya Giyim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <p><a href="https://isbeyzaa00.github.io/qsolutionsprojem/"><b>Ana Sayfa</b></a>    <a href="https://isbeyzaa00.github.io/caliismaekibim/"><b>Ekibimiz</b></a></p>
+            
+        </nav>
+    </header>
+
+    <main class="calculator-container">
+        <h2>Özel Tasarım Maliyet Hesaplayıcımız</h2>
+        <p>Hayalinizdeki kıyafet için parametreleri seçin, tahmini fiyatı anında görün.</p>
+
+        <div class="calc-form">
+            <div class="input-group">
+                <label for="urunAdedi">Ürün Adedi:</label>
+                <input type="number" id="urunAdedi" min="1" value="1">
+            </div>
+
+            <div class="input-group">
+                <label for="kumasTuru">Kumaş Kalitesi:</label>
+                <select id="kumasTuru">
+                    <option value="100">Standart Pamuk</option>
+                    <option value="250">İpek Karışımlı</option>
+                    <option value="500">Kaşmir</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <input type="checkbox" id="ozelIsleme">
+                <label for="ozelIsleme">El İşçiliği Nakış (+500 TL)</label>
+            </div>
+
+            <button id="btnHesapla">Maliyeti Hesapla</button>
+
+            <div id="sonucAlani" class="result-display">
+                Tahmini Tutar: <span id="tutarDegeri">0</span> TL
+            </div>
+        </div>
+    </main>
+
+    <script src="calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* --- DEĞİŞKENLER VE KURUMSAL RENKLER --- */
+:root {
+    --gold: #9c8e4f;       /* Altın sarısı */
+    --dark-grey: #121313; /* Kurumsal metin rengi */
+    --soft-bg: #d0c067;   /* Göz yormayan arka plan */
+    --white: #ffffff;
+    --shadow: 0 10px 30px rgba(197, 160, 89, 0.15); /* Kurumsal gölge  */
+}
+
+body {
+    background-color: var(--soft-bg);
+    color: var(--dark-grey);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+/* --- TASK 4.1: HESAPLAMA MODÜLÜ TASARIMI --- */
+.calculator-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    background: var(--white);
+    border-radius: 20px; /* Modern yumuşak köşeler [cite: 84] */
+    box-shadow: var(--shadow); /* Derinlik etkisi [cite: 84] */
+    border-top: 5px solid var(--gold);
+}
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--gold);
+}
+
+input[type="number"], select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: var(--gold);
+    outline: none;
+}
+
+#btnHesapla {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--dark-grey);
+    color: var(--gold);
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Hover etkileşimi*/
+}
+
+#btnHesapla:hover {
+    background-color: var(--gold);
+    color: var(--white);
+    transform: translateY(-3px); /* Etkileşimli sıçrama */
+}
+
+.result-display {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fcf8f0;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+#quiz-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.option-btn {
+    width: 100%;
+    padding: 18px;
+    margin: 10px 0;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    text-align: left;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Yumuşak geçiş efekti */
+}
+
+.option-btn:hover {
+    background-color: #fdf8ef;
+    border-color: var(--gold);
+    padding-left: 25px; /* Dinamik kayma efekti */
+}
+
+#score-text {
+    color: var(--gold);
+    font-size: 2rem;
+    font-weight: 800;
+}
